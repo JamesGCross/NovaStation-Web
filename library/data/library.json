@@ -1,0 +1,42 @@
+[{
+	"novaId": "00001",
+	"name": "The Secret History",
+
+	"classification": {
+		"category": "book",
+		"format": "paperback"
+	},
+
+	"contributors": [
+		{
+			"role": "author",
+			"name": "Donna Tartt"
+		}
+	],
+
+	"status": ["owned"],
+
+	"location": {
+		"room": "",
+		"shelf": "",
+		"drawer": "",
+		"row": ""
+	},
+
+	"identifiers": [
+		{
+			"type": "ISBN",
+			"value": "978-1400031702"
+		}
+	],
+
+	"history": {
+		"acquired": "May 2007",
+		"completed": "June 2007"
+	},
+
+	"metadata": {
+		"created": "",
+		"modified": ""
+	}
+}]

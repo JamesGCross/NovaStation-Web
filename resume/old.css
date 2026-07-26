@@ -1,0 +1,75 @@
+/* ===== Global ===== */
+
+body {
+	background-color: #111111;
+	color: #d8d8d8;
+	font-family: Georgia, serif;
+	line-height: 1.6;
+	margin: 0;
+	padding: 0;
+}
+
+/* ===== Main Content Container ===== */
+
+.container {
+	max-width: 1000px;
+	margin: 0 auto;
+	padding: 20px;
+}
+
+/* ===== Headers ===== */
+
+h1 {
+	color: #e8e0d0;
+	font-size: 4rem;
+	margin-bottom: 10px;
+}
+
+h2 {
+	color: #b8860b;
+	margin-top: 50px;
+}
+
+h3 {
+	color: #d4af37;
+	margin-bottom: 10px;
+	
+}
+
+h4 {
+	color: rgb(155, 66, 66);
+	margin-bottom: 8px
+}
+
+/* ===== Paragraphs ===== */
+
+p {
+	
+	margin-bottom: 10px;
+}
+
+/* ===== Links ===== */
+
+a {
+	color: rgb(245, 237, 237);
+}
+a:visited {
+	color: #37bfd4;
+	text-decoration: none;
+}
+
+a:hover {
+	color: #f0c75e;
+	text-decoration: underline;
+}
+
+/* ===== Lists ===== */
+
+ul {
+	margin-top: 0px;
+	margin-bottom: 10px
+}
+
+li{
+	margin-bottom: 6px;
+}
